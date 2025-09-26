@@ -1,0 +1,1 @@
+export {default as Insight } from '@/components/icons/IconInsight.vue'
